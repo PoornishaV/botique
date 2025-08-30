@@ -1,0 +1,44 @@
+.dot-line-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 100vh;
+  background-color: #fdfdfd;
+}
+
+.dot {
+  border-radius: 50%;
+  animation: bounce 1.8s infinite ease-in-out;
+}
+
+.big-dot {
+  width: 25px;
+  height: 25px;
+  background-color: rgba(24, 154, 180, 1);
+  animation-delay: 0s;
+}
+
+.medium-dot {
+  width: 20px;
+  height: 20px;
+  background-color: rgba(24, 154, 180, 0.7);
+  animation-delay: 0.2s;
+}
+
+.small-dot {
+  width: 15px;
+  height: 15px;
+  background-color: rgba(24, 154, 180, 0.5);
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
